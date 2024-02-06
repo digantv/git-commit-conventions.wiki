@@ -12,7 +12,7 @@
 
 ## Structure Of Conventional Commit
 
-###<type>(<optional-scope>): <description
+###type(optional-scope): description
 
 [optional-body]
 
